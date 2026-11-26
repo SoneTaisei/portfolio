@@ -57,6 +57,31 @@ const PORTFOLIO_PROJECTS = [
   // 制作ゲーム作品群 (YouTube動画あり)
   // ==========================================
   {
+    id: "susume-gaikotsu",
+    category: "game",
+    featured: false,
+    title: "進め!ガイコツくん!",
+    subTitle: "C++ / SoneEngine / 3D2Dアクション / 3年次 個人制作",
+    repoUrl: "",
+    youtubeId: "ygX3y996cCg",
+    youtubeUrl: "https://youtu.be/ygX3y996cCg",
+    image: "https://i.ytimg.com/vi/ygX3y996cCg/hqdefault.jpg",
+    icon: "fa-solid fa-skull",
+    iconColor: "#e11d48",
+    tags: ["3年次 個人制作", "C++", "SoneEngine", "3D2Dアクション", "2D横スクロール"],
+    shortDesc: "自作ゲームエンジン「SoneEngine」で制作した、3Dモデルを使った2D横スクロールアクション（3D2Dアクション）ゲーム。",
+    details: {
+      summary: "3年次の個人制作として、自作ゲームエンジン『SoneEngine』を用いて開発した3D2Dアクションゲームです。立体的な3Dモデルを活かしたビジュアル表現と、2D横スクロールアクションならではの直感的な操作性を組み合わせて制作しました。",
+      role: "個人制作（企画、プログラム、SoneEngineを用いたゲーム実装全般）",
+      period: "3年次 個人制作",
+      points: [
+        "【自作エンジンでの制作】自作ゲームエンジン『SoneEngine』を使用し、3年次の個人制作としてゲーム本編を一貫して開発",
+        "【3D2Dアクションの実装】3Dモデルによる立体的な表現を取り入れつつ、2D横スクロールアクションとして遊べるゲーム構造を実装",
+        "【開発基盤の実践検証】実際のアクションゲームを1本作り上げることで、SoneEngineの描画やゲームループ等の実用性を検証"
+      ]
+    }
+  },
+  {
     id: "itsumademo-shippaisaku",
     category: "game",
     featured: false,
