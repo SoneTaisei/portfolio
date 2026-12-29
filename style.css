@@ -137,13 +137,16 @@ code {
   color: var(--text-main);
 }
 
-.nav-brand-avatar {
+.nav-brand-avatar-img {
   width: 36px;
   height: 36px;
   display: block;
   flex-shrink: 0;
   object-fit: contain;
   image-rendering: pixelated;
+  background: transparent;
+  border: none;
+  box-shadow: none;
 }
 
 .nav-brand-name {
