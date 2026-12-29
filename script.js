@@ -693,7 +693,8 @@ function initWikiToc() {
     { id: 'skills-lang', el: document.getElementById('skills-lang') },
     { id: 'skills-graphics', el: document.getElementById('skills-graphics') },
     { id: 'skills-engine', el: document.getElementById('skills-engine') },
-    { id: 'works', el: document.getElementById('works') }
+    { id: 'works', el: document.getElementById('works') },
+    { id: 'engine-quiz', el: document.getElementById('engine-quiz') }
   ].filter(item => item.el !== null);
 
   window.addEventListener('scroll', () => {
@@ -707,6 +708,14 @@ function initWikiToc() {
         currentId = item.id;
       }
     });
+
+    // ページ最下部到達時は末尾セクションをアクティブにする
+    if (
+      watchedTargets.length > 0 &&
+      window.innerHeight + scrollY >= document.documentElement.scrollHeight - 40
+    ) {
+      currentId = watchedTargets[watchedTargets.length - 1].id;
+    }
 
     if (currentId) {
       tocLinks.forEach((link) => {
