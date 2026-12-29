@@ -71,3 +71,5 @@ git push -u origin main
 ゲームの実際のスクリーンショットやデモGIFを追加したい場合：
 1. `assets/images/` フォルダに画像ファイルを配置します（例: `sone-engine.png`）。
 2. `index.html` の各カード内のプレビュー領域（`<div class="mock-canvas ...">`）を `<img>` タグに置き換えるか、CSSで背景画像として指定できます。
+
+サイトはこちら-> https://sonetaisei.github.io/portfolio/
